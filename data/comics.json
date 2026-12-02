@@ -1,0 +1,82 @@
+{
+    "comics": [
+        {
+            "id": "petualangan-steve-creeper",
+            "title": "Petualangan Steve & Creeper",
+            "author": "Admin Minecraft",
+            "description": "Komik contoh tema Minecraft. Kamu bisa hapus ini dan menempelkan komik/foto sendiri lewat halaman Admin.",
+            "cover": "assets/sample/page1.svg",
+            "status": "ongoing",
+            "created": 1796175713,
+            "updated": 1796175713,
+            "chapters": [
+                {
+                    "id": "1",
+                    "number": 1,
+                    "title": "Sssss... Creeper!",
+                    "pages": [
+                        "assets/sample/page1.svg",
+                        "assets/sample/page2.svg",
+                        "assets/sample/page3.svg"
+                    ],
+                    "created": 1796175713
+                }
+            ]
+        },
+        {
+            "id": "brim-ngamuk",
+            "title": "brim ngamuk",
+            "author": "panca",
+            "description": "cerita nya sangat seru banget lohh",
+            "cover": "uploads/20261202-022230-52632fef66.png",
+            "status": "completed",
+            "created": 1796178150,
+            "updated": 1796178541,
+            "chapters": [
+                {
+                    "id": "1",
+                    "number": 2,
+                    "title": "awal perjalanan",
+                    "pages": [
+                        "uploads/20261202-022356-a45d0fc9fb.png"
+                    ],
+                    "created": 1796178236
+                },
+                {
+                    "id": "2",
+                    "number": 3,
+                    "title": "di desa",
+                    "pages": [
+                        "uploads/20261202-022541-826b96adb6.png"
+                    ],
+                    "created": 1796178341
+                },
+                {
+                    "id": "3",
+                    "number": 4,
+                    "title": "masuk",
+                    "pages": [
+                        "uploads/20261202-022716-2cf45f8827.png",
+                        "uploads/20261202-022719-44e441dda1.png",
+                        "uploads/20261202-022721-30d9526d82.png"
+                    ],
+                    "created": 1796178441
+                },
+                {
+                    "id": "4",
+                    "number": 5,
+                    "title": "",
+                    "pages": [
+                        "uploads/20261202-022853-c29fdaf3b1.png",
+                        "uploads/20261202-022857-054c2bf7df.png",
+                        "uploads/20261202-022858-b1a17e156d.png",
+                        "uploads/20261202-022858-c10cdde295.png",
+                        "uploads/20261202-022858-459cdd1b99.png",
+                        "uploads/20261202-022858-0198e095e4.png"
+                    ],
+                    "created": 1796178541
+                }
+            ]
+        }
+    ]
+}
